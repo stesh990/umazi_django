@@ -1,0 +1,27 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+</head>
+<body>
+    <a href="{% url 'my_about'%}">about</a>
+    <a href="{% url 'my_contact'%}">contact</a>
+    <a href="{% url 'my_gallery'%}">gallery</a>
+    <a href="{% url 'my_services'%}">services</a>
+    <!-- another method to use -->
+    <!-- <a href="/about">About</a> -->
+      <h2>This is my homepage</h2>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque cupiditate natus doloremque itaque nulla quaerat et accusantium vero facilis perferendis ab ad ut, porro delectus fugiat in! Culpa, modi laborum!
+    At, aperiam inventore! Quisquam eveniet non libero error pariatur nam nemo perferendis ut a doloremque, vitae repellat eos autem consectetur beatae quae, illo perspiciatis ab earum accusamus, vero ad. Exercitationem!
+    Ipsa possimus vitae debitis esse tenetur amet ratione eius, eaque itaque excepturi saepe dignissimos natus eos, voluptatem cumque nam molestiae. Eaque harum eius blanditiis tempore odit velit nostrum, molestias impedit.</p>
+
+
+    <img src="{% static 'images/Mangoesimg.jfif' %}" alt="">
+
+</body>
+</html>
