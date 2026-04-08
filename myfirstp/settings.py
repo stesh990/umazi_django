@@ -1,3 +1,4 @@
+import os
 """
 Django settings for myfirstp project.
 
@@ -25,7 +26,7 @@ SECRET_KEY = 'django-insecure-cb4wm4#x$jwdv+1#=coxqlp5^x*1@a1ann6ss!qs5=*wifn@g9
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['.onrender.com']
 
 
 # Application definition
@@ -115,4 +116,13 @@ USE_TZ = True
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/6.0/howto/static-files/
 
+
 STATIC_URL = '/static/'
+
+STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
+
+MIDDLEWARE = [
+    'django.middleware.security.SecurityMiddleware',
+    'whitenoise.middleware.WhiteNoiseMiddleware',
+    # keep the rest of your middleware here
+]
